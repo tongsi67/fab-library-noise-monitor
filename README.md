@@ -8,9 +8,9 @@ Developing a library noise monitoring solution that detects excessive volume and
 * **Initial Plan & Backup Plan:** Start with a sound sensor input, 3-state indicator logic simulated in Tinkercad, and a 3D-printed/laser-cut housing. If a real sound sensor proves noisy or hard to tune in the library, pivot to adjusted threshold/averaging logic or a simpler input/indicator setup while keeping the same core monitor concept.
 
 ## 2. Fab Lab & Design Plan
-* **Tools & Materials:** [e.g., 3D printer, laser cutter, acrylic/plywood, sound sensor, microcontroller, LEDs]
-* **3D Model & Enclosure:** [Describe housing, stand, or mount ideas and link/upload design files here]
-* **Microcontroller & Tinkercad Simulation:** [Describe inputs, outputs, and states; paste your Tinkercad link here]
+* **Tools & Materials:** High school Fab Lab tools (such as 3D printers and laser cutters), affordable sound/input components, indicator LEDs or output parts, and enclosure materials.
+* **3D Model & Enclosure:** Compact housing or stand/mount designed for library tables or quiet zones, with clean space for wiring and status visibility.
+* **Microcontroller & Tinkercad Simulation:** Circuit and state logic tested in Tinkercad to read noise/input levels and switch across 3 clear indicator states before building hardware.
 
 ## 3. Progress Log & Game-Plan Pivots
 * **[Date — Milestone 1]:** [What you built, tested, or simulated + screenshot/photo]
