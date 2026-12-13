@@ -3,9 +3,9 @@ Developing a library noise monitoring solution that detects excessive volume and
 # Library Noise & Quiet-Zone Monitor
 
 ## 1. Project Concept & Problem
-* **School / Library Need:** [Describe why quiet/study zones get loud and how this monitor helps]
-* **Core Idea:** [Briefly explain your 3-stage noise indicator or quiet-zone monitor concept]
-* **Initial Plan & Backup Plan:** [Note your first approach and what you'll try if thresholds or parts behave differently]
+* **School / Library Need:** Group tables and study spots in our high school library easily get loud without students noticing, disrupting quiet study and reading areas.
+* **Core Idea:** A compact, low-cost 3-stage quiet-zone monitor built with Fab Lab tools that reads sound levels and gives clear visual feedback across quiet, moderate, and too-loud states.
+* **Initial Plan & Backup Plan:** Start with a sound sensor input, 3-state indicator logic simulated in Tinkercad, and a 3D-printed/laser-cut housing. If a real sound sensor proves noisy or hard to tune in the library, pivot to adjusted threshold/averaging logic or a simpler input/indicator setup while keeping the same core monitor concept.
 
 ## 2. Fab Lab & Design Plan
 * **Tools & Materials:** [e.g., 3D printer, laser cutter, acrylic/plywood, sound sensor, microcontroller, LEDs]
@@ -19,3 +19,4 @@ Developing a library noise monitoring solution that detects excessive volume and
 ## 4. Files & References
 * **Design & Code Files:** [List file names or folders in this repo, e.g., `cad/`, `code/`, `images/`]
 * **Tutorials, Datasheets & Links:** [Paste helpful guides, datasheets, or reference links as you use them]
+
