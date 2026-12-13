@@ -13,9 +13,10 @@ Developing a library noise monitoring solution that detects excessive volume and
 * **Microcontroller & Tinkercad Simulation:** Circuit and state logic tested in Tinkercad to read noise/input levels and switch across 3 clear indicator states before building hardware.
 
 ## 3. Progress Log & Game-Plan Pivots
-* **[Date — Milestone 1]:** [What you built, tested, or simulated + screenshot/photo]
-* **[Date — Challenge & Pivot]:** [What went wrong or surprised you, why you changed direction, and what you did next]
-
+* **[Date — Setup & Concept]:** Set up the GitHub repository and starter documentation template for the Library Noise & Quiet-Zone Monitor, outlining the initial 3-stage monitor plan and backup plan if sensor thresholds or parts need adjustment.
+* **[Date — Next Milestone]:** [Log your next 3D model, Tinkercad simulation, or Fab Lab test here as you build.]
+* **[Date — Challenge & Pivot]:** [Record any issue that comes up, why you changed your game plan, and what you tried next.]
+  
 ## 4. Files & References
 * **Design & Code Files:** [List file names or folders in this repo, e.g., `cad/`, `code/`, `images/`]
 * **Tutorials, Datasheets & Links:** [Paste helpful guides, datasheets, or reference links as you use them]
