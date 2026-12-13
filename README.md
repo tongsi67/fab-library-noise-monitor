@@ -18,6 +18,5 @@ Developing a library noise monitoring solution that detects excessive volume and
 * **[Date — Challenge & Pivot]:** [Record any issue that comes up, why you changed your game plan, and what you tried next.]
   
 ## 4. Files & References
-* **Design & Code Files:** [List file names or folders in this repo, e.g., `cad/`, `code/`, `images/`]
-* **Tutorials, Datasheets & Links:** [Paste helpful guides, datasheets, or reference links as you use them]
-
+* **Design & Code Files:** [Add links or file paths as you upload them, e.g., `cad/`, `code/`, `images/`, or your Tinkercad link]
+* **Tutorials, Datasheets & Links:** [Paste helpful Fab Lab guides, component datasheets, or reference links as you use them]
